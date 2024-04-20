@@ -1,6 +1,6 @@
 Welcome to the Checkpoint_8 wiki!
 
-## Ejercicio teórico.
+### Ejercicio teórico.
 
     1. ¿Qué tipo de bucles hay en JavaScript?
     2. ¿Cuáles son las diferencias entre const, let y var?
@@ -11,7 +11,7 @@ Welcome to the Checkpoint_8 wiki!
     7. ¿Qué es una promesa en JavaScript?
     8. ¿Qué hacen async y await por nosotros?
 
-## Ejercicio práctico.
+### Ejercicio práctico.
 
     1. Cree un bucle for en JavaScript que imprima cada nombre en esta lista:
            miLista = “velma”, “exploradora”, “jane”, “john”, “harry”
