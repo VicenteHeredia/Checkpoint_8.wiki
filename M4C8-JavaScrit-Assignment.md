@@ -13,7 +13,7 @@ Welcome to the Checkpoint_8 wiki!
 
 ## Ejercicio práctico.
 
-    1. Cree un bucle for en JS que imprima cada nombre en esta lista:
+    1. Cree un bucle for en JavaScript que imprima cada nombre en esta lista:
            miLista = “velma”, “exploradora”, “jane”, “john”, “harry”
     2. Cree un bucle while que recorra la misma lista y también imprima los nombres.
            Nota: Recuerda crear un contador para que el ciclo no sea infinito.
