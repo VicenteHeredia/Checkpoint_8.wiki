@@ -1,6 +1,6 @@
 Ejercicio teórico:
 
-## ¿Qué tipo de bucles hay en JavaScript?
+# ¿Qué tipo de bucles hay en JavaScript?
 
 Los bucles nos permiten repetir el código, de forma fácil y rápida, las veces que lo necesitemos.
 
