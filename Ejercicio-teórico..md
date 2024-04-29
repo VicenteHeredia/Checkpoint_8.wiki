@@ -6,7 +6,3 @@
 ### 6. ¿Qué es la programación orientada a objetos?
 ### 7. ¿Qué es una promesa en JavaScript?
 ### 8. ¿Qué hacen async y await por nosotros?
-
-### Ejercicio práctico.
-
-https://github.com/VicenteHeredia/Checkpoint_8/blob/main/javascript.js
