@@ -896,5 +896,3 @@ Otro problema que puede surgir es la falta de manejo adecuado de errores al util
 Además, debemos tener en cuenta que el uso excesivo de async-await puede llevar a un código poco eficiente. Si tenemos múltiples operaciones asincrónicas y las esperamos una tras otra con await, estaremos bloqueando la ejecución de otras tareas y perdiendo el beneficio de la programación asíncrona.
 Debemos recordar que async-await solo funciona dentro de funciones marcadas como “async”. Si intentamos utilizar await fuera de una función asíncrona, nos encontraremos con errores de sintaxis.
 
-**Enlace este ejercicio:**
-https://github.com/VicenteHeredia/Checkpoint_8/wiki#m4c8-javascript-assignment
