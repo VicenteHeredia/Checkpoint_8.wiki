@@ -862,16 +862,15 @@ Otro problema que puede surgir es la falta de manejo adecuado de errores al util
 Además, debemos tener en cuenta que el uso excesivo de async-await puede llevar a un código poco eficiente. Si tenemos múltiples operaciones asincrónicas y las esperamos una tras otra con await, estaremos bloqueando la ejecución de otras tareas y perdiendo el beneficio de la programación asíncrona.
 Debemos recordar que async-await solo funciona dentro de funciones marcadas como “async”. Si intentamos utilizar await fuera de una función asíncrona, nos encontraremos con errores de sintaxis.
 
-Enlace:
+Enlace al ejercicio teórico:
 https://github.com/VicenteHeredia/Checkpoint_8.wiki.git
 
+
 ## Ejercicio práctico.
-#### Código.
-```
-/*
+
 Cree un bucle for en JavaScript que imprima cada nombre en esta lista:
 miLista = “velma”, “exploradora”, “jane”, “john”, “harry”
-*/
+```
 var miLista = [
     'velma',
     'exloradora',
@@ -883,20 +882,22 @@ var miLista = [
     for (var i = 0; i < miLista.length; i++) {
     console.log(miLista[i]);
     }
-    
-    /*
-    Cree un bucle while que recorra la misma lista y también imprima los nombres
-    */
+```    
+
+Cree un bucle while que recorra la misma lista y también imprima los nombres
+```
     var i = 0;
     while (i < miLista.length) {
     console.log(miLista[i]);
     i++;
     }
-    
-    /*
-    Cree una función de flecha que devuelva "Hola mundo"
-    */
+```    
+
+Cree una función de flecha que devuelva "Hola mundo"
+```
     saludo = () => { console.log("Hola mundo"); }
     saludo();
 ```
+
+Enlace al ejercicio práctico:
 https://github.com/VicenteHeredia/Checkpoint_8.git
