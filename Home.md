@@ -3,6 +3,8 @@
 Los bucles nos permiten repetir el código, de forma fácil y rápida, las veces que lo necesitemos.
 
 La forma de funcionamiento es la siguiente.
+![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/86707276-8403-4a10-a0c1-03d7599d6864)
+
 > Fuente: lenguajejs.com
 
 Hay muchos diferentes tipos de bucles, pero esencialmente, todos hacen lo mismo: repiten una acción varias veces.
@@ -25,20 +27,15 @@ while (i < 5) {
 }
 ```
 Los pasos que se realizan para comprender de lo que ocurre dentro del código anterior son los siguientes:
-```
-Antes de empezar	i = undefined	Antes de comenzar el programa.	
-Iteración #1	i = 0	¿(0 < 5)? Verdadero. Mostramos 0 por pantalla.	i = 0 + 1
-Iteración #2	i = 1	¿(1 < 5)? Verdadero. Mostramos 1 por pantalla.	i = 1 + 1
-Iteración #3	i = 2	¿(2 < 5)? Verdadero. Mostramos 2 por pantalla.	i = 2 + 1
-Iteración #4	i = 3	¿(3 < 5)? Verdadero. Mostramos 3 por pantalla.	i = 3 + 1
-Iteración #5	i = 4	¿(4 < 5)? Verdadero. Mostramos 4 por pantalla.	i = 4 + 1
-Iteración #6	i = 5	¿(5 < 5)? Falso. Salimos del bucle.
-```
+
+![Captura desde 2024-04-29 17-01-22](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/ce972519-f707-4bc5-b774-3304c657639b)
+> Fuente: lenguajejs.com
+
 La operación i = i + 1 es lo que se suele llamar un incremento de una variable. Es muy común simplificarla como i++, que hace exactamente lo mismo: aumenta en 1 su valor.
 
 #### Bucle do...while.
 
-Es una variación del bucle while. La diferencia fundamental, a parte de variar un poco la sintaxis, es que este tipo de bucle siempre se ejecuta una vez, al contrario que el bucle while que en algún caso podría no ejecutarse nunca.
+Es una variación del bucle while. La diferencia fundamental, a parte de variar un poco la sintaxis, es que **este tipo de bucle siempre se ejecuta una vez, al contrario que el bucle while que en algún caso podría no ejecutarse nunca.**
 
 Veamos un ejemplo práctico de sintaxis:
 ```
@@ -52,10 +49,10 @@ do {
 console.log("Bucle finalizado");
 ```
 En el código podemos observar lo siguiente:
-    • En lugar de utilizar un while desde el principio junto a la condición, escribimos do.
-    • El while con la condición se traslada al final del bucle.
-    • Lo que ocurre en este caso es que el interior del bucle se realiza siempre, y sólo se analiza la condición al terminar el bucle, por lo que aunque no se cumpla, se va a realizar al menos una vez.
-    • Este tipo de buble es interesante cuando queremos establecer un bucle pero queremos que siempre se realice una vez, independientemente de si cumple o no la condición.
+* En lugar de utilizar un while desde el principio junto a la condición, escribimos do.
+* El while con la condición se traslada al final del bucle.
+* Lo que ocurre en este caso es que el interior del bucle se realiza siempre, y sólo se analiza la condición al terminar el bucle, por lo que aunque no se cumpla, se va a realizar al menos una vez.
+* Este tipo de bucle es interesante cuando queremos establecer un bucle pero queremos que siempre se realice una vez, independientemente de si cumple o no la condición.
 
 #### Bucle for.
 
@@ -66,12 +63,12 @@ Para entender su funcionamiento, vamos a tomar como referencia el ejemplo anteri
 for (let i = 0; i < 5; i++) {
   console.log("Valor de i:", i);
 }
-``
+```
 La descrición del código es el siguiente:
-    • Separamos por ; lo que establecemos dentro de los paréntesis del for.
-    • Lo primero es la inicialización let i = 0. Esto ocurre sólo una vez antes de empezar el bucle.
-    • Lo segundo es la condición i < 5. Esto se comprueba al principio de cada iteración.
-    • Lo tercero es el incremento i++, es decir, i = i + 1. Esto ocurre al final de cada iteración.
+Separamos por ; lo que establecemos dentro de los paréntesis del for.
+Lo primero es la inicialización let i = 0. Esto ocurre sólo una vez antes de empezar el bucle.
+Lo segundo es la condición i < 5. Esto se comprueba al principio de cada iteración.
+Lo tercero es el incremento i++, es decir, i = i + 1. Esto ocurre al final de cada iteración.
 
 Podemos observar que la sintaxis de un bucle for es mucho más compacta y rápida de escribir que la de un bucle while, sin embargo puede parecernos más críptica cuando la vemos por primera vez.
 
@@ -153,7 +150,6 @@ console.log("Bucle finalizado.")
 En este código podemos observar que el incremento que tenemos en la última línea dentro del bucle i = i + 1;, a diferencia del bucle for, no ocurre en el bucle while dentro del if, por lo que en la iteración 5, se entrará en el bucle if, el continue hará que saltes al principio del bucle pero no se incrementará el contador porque en ningún caso estamos pasando por el incremento. Por esa razón, nos quedaremos en un eterno bucle infinito, salvo que incluyamos un incremento dentro del if y antes del continue.
 
 La diferencia del continue en el bucle while y en el bucle for, es que en el primero, el incremento se hace de forma manual y se tiene que llegar explícitamente a esa parte para incrementar el valor del contador. En el caso del for, el incremento va incluido en la parte entre paréntesis, por lo que al hacer el continue se incrementa automáticamente.
-
 ### 2. ¿Cuáles son las diferencias entre const, let y var?
 
 Para responder a esta pregunta creo que es interesante ver la evolución que ha tenido JavaScript en el tiempo.
@@ -320,6 +316,7 @@ Todas ellas se elevan a la parte superior de su ámbito. Pero mientras que las v
 Mientras que var y let pueden ser declaradas sin ser inicializadas, const debe ser inicializada durante la declaración.
 
 > Fuente: freecodecamp.org
+
 ### 3. ¿Qué es una función de flecha?
 La funcione flecha es una forma simple y concisa para crear funciones, que a menudo es mejor que la expresió de función.
 
