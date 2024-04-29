@@ -1,8 +1,8 @@
 Welcome to the Checkpoint_8 wiki!
 
 ### Ejercicio teórico.
+###    1. ¿Qué tipo de bucles hay en JavaScript?
 
-    1. ¿Qué tipo de bucles hay en JavaScript?
     2. ¿Cuáles son las diferencias entre const, let y var?
     3. ¿Qué es una función de flecha?
     4. ¿Qué es la deconstrucción de variables?
