@@ -753,9 +753,7 @@ Las variables y constantes incluidas en una clase se denominan propiedades, y se
 Ejemplo
 Piensa, por ejemplo, en el protagonista (héroe) de un juego. Tiene una serie de variables relacionadas con él (vidas, fuerza, energía, etc...), pero también tiene una serie de funciones relacionadas con él (hablar, disparar, curar, etc...). Todas ellas, las podríamos agrupar en una clase porque tienen relación con ese concepto de personaje:
 
-Personaje
-----------
-
+Personaje:
 - Vidas restantes (propiedad)      # Número de vidas que le quedan al personaje
 - Fuerza (propiedad)               # Número que representa la fuerza del personaje
 - Energía (propiedad)              # Número que representa la energía de la vida actual
