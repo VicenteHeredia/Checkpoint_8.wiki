@@ -356,6 +356,7 @@ let func = function(arg1, arg2, ..., argN) {
 };
 ```
 Lo podemos ver con el ejemplo concreto siguiente.
+
 ![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/fbf12048-09a8-4d92-aa85-0a3d4d3b4d57)
 > Fuente: ed.team
 ```
