@@ -360,13 +360,13 @@ Lo podemos ver con el ejemplo concreto siguiente.
 > Fuente: ed.team
 ```
 let sum = (a, b) => a + b;
+```
 
-/* Esta función de flecha es una forma más corta de:
-
+Esta función de flecha es una forma más corta de:
+```
 let sum = function(a, b) {
   return a + b;
 };
-*/
 
 console.log( sum(1, 2) ); // 3
 ```
@@ -403,7 +403,7 @@ Las funciones de flecha pueden parecer desconocidas y poco legibles al principio
 
 Son muy convenientes para acciones simples de una línea.
 
-También exite la función de flecha multilínea.
+También existe la función de flecha multilínea.
 La función de flecha que hemos visto anteriormente es muy simple. Toma los parámetros a la izquierda de =>, los evalúa y devuelve la expresión del lado derecho.
 
 A veces necesitamos una función más compleja, con múltiples expresiones o sentencias. En ese caso debemos encerrarlos entre llaves. La diferencia principal es que las llaves necesitan usar un return para devolver un valor (tal como lo hacen las funciones comunes).
@@ -431,7 +431,11 @@ La denominada deconstrucción de variables es también denominada en español co
 La asignación de desestructuración es una característica que tiene JavaScript desde ECMAScript-6.
 
 
-La desestructuración es una expresión que hace posible extraer valores de las matrices, o propiedades de objetos, en otras variables. Es decir, podemos obtener datos de matrices y objetos, y asignarlos a variables. Veamos un ejemplo.
+La desestructuración es una expresión que hace posible extraer valores de las matrices, o propiedades de objetos, en otras variables. Es decir, podemos obtener datos de matrices y objetos, y asignarlos a variables.
+![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/5cf9bc88-4ed8-46bd-a0fa-d0a71e2a9e25)
+> Fuente: velog.io
+
+Veamos un ejemplo.
 
 Antes de la aparición de la asignación de desestructuración, al querer extraer la información de una matriz, se hacía de la siguiente forma:
 ```
@@ -723,8 +727,10 @@ persona({nombre});//"Sara"
 ### 5. ¿Qué hace el operador de extensión en JavaScript?
 
 El operador de extensión también está disponible desde el año 2015 con ECMASCRIPT-6. En inglés se denomina spread operator. Así lo denominaremos a partir de ahora en esta explicación
+![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/befb66c7-2e15-4456-b53e-c7bc480a0322)
+> Fuente: medium.com
 
-Utilizando una función nativa de JavaScript como Math.max (que devuelve el argumento más grande de un array), planteamos lo siguiente:
+Utilizando una función nativa de JavaScript como Math.max (que devuelve el argumento más grande de un array), planteamos código como ejemplo:
 ```
 let arr = [3, 5, 1];
 
@@ -786,34 +792,19 @@ El concepto de orientación a objetos se ve muy claro cuando tenemos en nuestra 
 
 Las variables y constantes incluidas en una clase se denominan propiedades, y se utilizan para guardar información relacionada (se suele denominar estado). Por otro lado, las funciones incluidas en una clase se denominan métodos y se utilizan para realizar una acción relacionada con la clase.
 
-Ejemplo
-Piensa, por ejemplo, en el protagonista (héroe) de un juego. Tiene una serie de variables relacionadas con él (vidas, fuerza, energía, etc...), pero también tiene una serie de funciones relacionadas con él (hablar, disparar, curar, etc...). Todas ellas, las podríamos agrupar en una clase porque tienen relación con ese concepto de personaje:
+El siguiente gráfico aclara muy bien los conceptos de los que hablamos.
+![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/9784e2d8-2ffb-4ce1-89ac-ac53c28a6f42)
+> Fuente: lenguajejs.com
 
-Personaje
-- Vidas restantes (propiedad)      # Número de vidas que le quedan al personaje
-- Fuerza (propiedad)               # Número que representa la fuerza del personaje
-- Energía (propiedad)              # Número que representa la energía de la vida actual
-- Velocidad (propiedad)            # Número que representa la velocidad actual del personaje
-- Hablar (método)                  # Función que hará que el personaje diga algo
-- Disparar (método)                # Función que hará que el personaje dispare con su arma
-- Curar (método)                   # Función que hará que el personaje use un botiquín
-
-Sin embargo, el concepto de Clase es un concepto abstracto. En el juego, por ejemplo, podríamos tener dos héroes que podemos elegir al principio. Ambos héroes tienen los mismos atributos y funciones, pero son dos personajes diferentes. Por esa razón, en la programación orientada a objetos se tiene un concepto llamado Clase y otro concepto llamado Objeto:
-
-Programación orientada a objetos
-
-El primero de ellos, la Clase se refiere al concepto abstracto de personaje, mientras que el segundo de ellos, el objeto se refiere a un elemento particular. Por ejemplo, la clase podría ser Personaje, mientras que los objetos serían Mario y Luigi, ya que ambos se basan en un Personaje, pero tienen sus detalles particulares (Mario podría tener más vida, o Luigi más energía, diferentes velocidades, etc...).
-
-Similitud con la vida real
+Similitud con la vida real.
 Además de proveernos una forma de agrupar y organizar nuestro código y crear nuevos elementos basados en ellas sin repetirnos, las clases nos ofrecen una forma similar a la vida real de crear estructuras de datos, que de otra forma podría ser mucho más complejo.
 
-Si por ejemplo, necesitaramos añadir una variable que indique la velocidad que tiene el personaje, podríamos añadir una propiedad denominada velocidad que contenga un 5. Luego, podríamos incluir un método denominado correr que cambie esa propiedad velocidad a 10, y un método denominado caminar que la vuelva a cambiar a 5.
+Si por ejemplo, necesitásemos añadir una variable que indique la velocidad que tiene el personaje, podríamos añadir una propiedad denominada velocidad que contenga un 5. Luego, podríamos incluir un método denominado correr que cambie esa propiedad velocidad a 10, y un método denominado caminar que la vuelva a cambiar a 5.
 
 Como ves, se trata de una forma que se asemeja bastante al mundo real, y puede ser mucho más sencillo para nosotros crear estructuras de datos para nuestros programas porque sólo tenemos que pensar en el elemento en la vida real, e imitarlo al programarlo.
 
 Todo esto puede complicarse bastante, pero una vez sentadas estas bases, ya podemos comenzar a ver un poco de código para entender como funciona la Programación orientada a objetos en Javascript.
 
-> Fuente: lenguajejs.com
 
 ### 7. ¿Qué es una promesa en JavaScript?
 
@@ -905,5 +896,5 @@ Otro problema que puede surgir es la falta de manejo adecuado de errores al util
 Además, debemos tener en cuenta que el uso excesivo de async-await puede llevar a un código poco eficiente. Si tenemos múltiples operaciones asincrónicas y las esperamos una tras otra con await, estaremos bloqueando la ejecución de otras tareas y perdiendo el beneficio de la programación asíncrona.
 Debemos recordar que async-await solo funciona dentro de funciones marcadas como “async”. Si intentamos utilizar await fuera de una función asíncrona, nos encontraremos con errores de sintaxis.
 
-Enlace:
+**Enlace este ejercicio:**
 https://github.com/VicenteHeredia/Checkpoint_8/wiki#m4c8-javascript-assignment
