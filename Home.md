@@ -865,7 +865,7 @@ Además, debemos tener en cuenta que el uso excesivo de async-await puede llevar
 Debemos recordar que async-await solo funciona dentro de funciones marcadas como “async”. Si intentamos utilizar await fuera de una función asíncrona, nos encontraremos con errores de sintaxis.
 
 Enlace:
-
+https://github.com/VicenteHeredia/Checkpoint_8.wiki.git
 
 ## Ejercicio práctico.
 #### Código.
