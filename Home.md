@@ -338,8 +338,10 @@ Así pues, resumiendo, las diferencias entre variables son, básicamente, cuatro
 * Mientras que var y let pueden ser declaradas sin ser inicializadas, const debe ser inicializada durante la declaración.
 
 > Fuente: freecodecamp.org
+
 ### 3. ¿Qué es una función de flecha?
-La funcione flecha es una forma simple y concisa para crear funciones, que a menudo es mejor que la expresió de función.
+#### Definición.
+La funcione flecha es una forma simple y concisa para crear funciones, que a menudo es mejor que la expresión de función.
 
 Se llama función de flecha, porque se ve así:
 ```
