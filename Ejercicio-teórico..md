@@ -5,6 +5,8 @@ Ejercicio teórico:
 Los bucles nos permiten repetir el código, de forma fácil y rápida, las veces que lo necesitemos.
 
 La forma de funcionamiento es la siguiente.
+![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/939e751c-4832-40fa-96a2-b086610232ca)
+
 Fuente: lenguajejs.com
 
 Hay muchos diferentes tipos de bucles, pero esencialmente, todos hacen lo mismo: repiten una acción varias veces.
