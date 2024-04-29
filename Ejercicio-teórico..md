@@ -1,10 +1,8 @@
-Ejercicio teórico:
-
 # ¿Qué tipo de bucles hay en JavaScript?
 
 Los bucles nos permiten repetir el código, de forma fácil y rápida, las veces que lo necesitemos.
 
-La forma de funcionamiento es la siguiente.
+La forma de funcionamiento es la siguiente:
 ![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/939e751c-4832-40fa-96a2-b086610232ca)
 
 Fuente: lenguajejs.com
@@ -19,14 +17,14 @@ El bucle while es uno de los bucles más simples que podemos crear. Tiene tres p
 
 Con el siguiente ejemplo de sintaxis del código podemos entender su forma de funcionar:
 
-let i = 0;  // Inicialización de la variable contador
+`let i = 0;  // Inicialización de la variable contador`
 
-// Condición: Mientras la variable contador sea menor de 5
-while (i < 5) {
-  console.log("Valor de i:", i);
+`// Condición: Mientras la variable contador sea menor de 5`
+`while (i < 5) {`
+  `console.log("Valor de i:", i);`
 
-  i = i + 1; // Incrementamos el valor de i
-}
+  `i = i + 1; // Incrementamos el valor de i`
+`}`
 
 Los pasos que se realizan para comprender de lo que ocurre dentro del código anterior son los siguientes:
 
