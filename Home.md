@@ -13,7 +13,7 @@ Hay muchos diferentes tipos de bucles, pero esencialmente, todos hacen lo mismo:
 Los diversos mecanismos de bucle ofrecen diferentes formas de definir los puntos de inicio y terminación del bucle.
 **En JavaScript podemos realizar los siguientes tipos de bucles principalmente: while, do...while y for.**
 
-#### Bucle while.
+#### 1.1. Bucle while.
 
 El bucle while es uno de los bucles más simples que podemos crear. Tiene tres partes: la inicialización de la variable contador, la condición planteada y el incremento deseado.
 
@@ -35,7 +35,7 @@ Los pasos que se realizan para comprender de lo que ocurre dentro del código an
 
 La operación i = i + 1 es lo que se suele llamar un incremento de una variable. Es muy común simplificarla como i++, que hace exactamente lo mismo: aumenta en 1 su valor.
 
-#### Bucle do...while.
+#### 1.2. Bucle do...while.
 
 Es una variación del bucle while. La diferencia fundamental, a parte de variar un poco la sintaxis, es que **este tipo de bucle siempre se ejecuta una vez, al contrario que el bucle while que en algún caso podría no ejecutarse nunca.**
 
@@ -56,7 +56,7 @@ En el código podemos observar lo siguiente:
 * Lo que ocurre en este caso es que el interior del bucle se realiza siempre, y sólo se analiza la condición al terminar el bucle, por lo que aunque no se cumpla, se va a realizar al menos una vez.
 * Este tipo de bucle es interesante cuando queremos establecer un bucle pero queremos que siempre se realice una vez, independientemente de si cumple o no la condición.
 
-#### Bucle for.
+#### 1.3. Bucle for.
 
 El bucle for es quizás uno de los más utilizados en el mundo de la programación.
 Para entender su funcionamiento, vamos a tomar como referencia el ejemplo anterior utilizado para el bucle while:
