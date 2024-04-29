@@ -163,7 +163,7 @@ ECMAScript es una especificación de lenguaje de scripting en la que se basa Jav
 
 > Fuente: raulpacheco.dev
 
-#### Declaración de variable var.
+#### 2.2. Declaración de variable var.
 Antes de la llegada de ECMASCRIPT-6, las declaraciones var eran las que se utilizaban. Pero su uso daba algunos problemas a la hora de programar con ellas. 
 
 **Problema número 1**, relacionado con el ámbito de var.
@@ -237,7 +237,7 @@ Para poder mejorar la forma de utilizar la declaración de variables de una mane
 
 Tras la llegada de ECMASCRIPT-6, se han podido utilizar dos nuevas declaraciones de variables para programar: let y const. Veamos que ofrecen cada una de ellas.
 
-#### Declaración de variable let.
+#### 2.2. Declaración de variable let.
 let es una mejora de las declaraciones que antes se realizaban con var y  resuelve problemas que antes se daban.
 
 **Primera característica**: let tiene un ámbito de bloque.
@@ -285,7 +285,7 @@ Además, como una variable no puede ser declarada más de una vez dentro de un �
 **Característica tercera**: hoisting de let
 Al igual que  var, las declaraciones let se elevan a la parte superior. A diferencia de var que se inicializa como undefined, la palabra clave let no se inicializa. Sí que si intentas usar una variable let antes de declararla, obtendrás un Reference Error.
 
-#### Declaración de variable const.
+#### 2.3. Declaración de variable const.
 Las variables declaradas con const mantienen valores constantes.
 
 Veamos qué similitudes tiene con la declaración let.
@@ -329,7 +329,7 @@ Esto actualizará el valor de saludar.mensaje sin devolver errores.
 **Similitud tercera**: hoisting de const.
 Al igual que let, la declaración const se eleva a la parte superior, pero no se inicializan.
 
-#### Diferencias.
+#### 2.4. Diferencias.
 Así pues, resumiendo, las diferencias entre variables son, básicamente, cuatro:
 
 * Las declaraciones var tienen un ámbito global o un ámbito función/local, mientras que let y const tienen un ámbito de bloque.
