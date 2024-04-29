@@ -76,7 +76,7 @@ Podemos observar que la sintaxis de un bucle for es mucho más compacta y rápid
 
 La sintaxis del bucle for es mucho más práctica porque te obliga a escribir la inicialización, la condición y el incremento antes del propio bucle, y eso hace que no te olvides de estos tres puntos fundamentales, cosa que suele ocurrir en los bucles while, lo que suele desembocar en un bucle infinito. Aunque también puede ocurrir en el bucle for, suele ser menos habitual.
 
-#### Interrupción de bucles.
+**Interrupción de bucles.**
 Por norma general, un buen hábito de programación cuando creamos bucles es pensar la forma de hacer que esos bucles siempre vayan desde un número inicial a un número final y terminen las repeticiones. De esta forma son predecibles y fáciles de leer. Sin embargo, en algunas ocasiones nos puede interesar hacer interrupciones o saltos de iteraciones para conseguir algo más específico que con un bucle íntegro es más complejo de conseguir.
 
 Para interrumpir un bucle utilizaremos break, tanto en bucles while como en bucles for.
@@ -112,7 +112,7 @@ En este caso, no hay conflicto con los bucle while, ya que el break no vuelve a 
 
 No obstante, recuerda que estas interrupciones sólo deben usarse en casos muy específicos. Siempre es preferible que el bucle sea predecible y no tenga demasiadas situaciones excepcionales que interrumpan el flujo, ya que a la larga son difíciles de modificar y mantener.
 
-#### Salta un bucle.
+**Salta un bucle.**
 Puede ocurrir que queramos saltarnos una iteración concreta. Por ejemplo, queremos hacer un bucle que muestre los números del 0 al 10, pero queremos que el número 5 se lo salte y no lo muestre, continuando con el resto.
 
 Para eso podemos hacer uso de continue, que es una sentencia que al llegar a ella dentro de un bucle, el programa salta y abandona esa iteración, volviendo al principio del bucle.
@@ -131,7 +131,7 @@ En este caso se van a realizar las iteraciones desde 0 hasta 4, en la iteración
 
 En resumen, la iteración 5 nunca llegará al console.log, por lo que no se mostrará por pantalla.
 
-#### Bucles infinitos.
+**Bucles infinitos.**
 
 Tenemos que prestar mucha atención si utilizamos continue con un bucle while, puesto que puedemoss crear un bucle infinito como el del siguiente ejemplo:
 ```
