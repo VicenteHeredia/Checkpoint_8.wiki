@@ -428,6 +428,7 @@ La denominada deconstrucción de variables es también denominada en español co
 
 La asignación de desestructuración es una característica que tiene JavaScript desde ECMAScript-6.
 
+
 La desestructuración es una expresión que hace posible extraer valores de las matrices, o propiedades de objetos, en otras variables. Es decir, podemos obtener datos de matrices y objetos, y asignarlos a variables. Veamos un ejemplo.
 
 Antes de la aparición de la asignación de desestructuración, al querer extraer la información de una matriz, se hacía de la siguiente forma:
@@ -581,7 +582,7 @@ let nombre, pais, trabajo;
 console.log(nombre);// Error : "Unexpected token ="
 ```
 
-Pero, ¡atención!, ¿qué acaba de pasar?: nos hemos olvidado de agregar () antes de las llaves.
+Por qué nos devuelve un "Error": nos hemos olvidado de agregar () antes de las llaves.
 
 Los paréntesis alrededor de la declaración de asignación es una sintaxis requerida cuando usamos la asignación de desestructuración sin una declaración. Esto es así porque los {} en el lado izquierdo se considera un bloque y no un objeto literal. Así que aquí está como hacer esto de la marea correcta:
 ```
@@ -641,7 +642,7 @@ console.log(compañera);//"Annie"
 ```
 Entonces nombre fue extraído de persona y asignado a una variable diferente. La variable amiga, por otra parte, fue undefined en persona, por lo que la variable compañera tiene asignado el valor por defecto.
 
-Nombre de propiedad calculado
+Nombre de propiedad calculado.
 El nombre de propiedad calculado es otra característica de los objetos que también funciona para la desestructuración. Puedes especificar el nombre de una propiedad a través de una expresión, si lo pone entre corchetes.
 ```
 let propiedad = "nombre";
@@ -766,6 +767,7 @@ El operador spread utiliza internamente iteradores para iterar los elementos.
 El operador spread es usado para pasar un array a funciones que normalmente requieren una lista de muchos argumentos.
 
 > Fuente: es.javascript.info
+
 ### 6. ¿Qué es la programación orientada a objetos?
 
 La Programación Orientada a Objetos (POO, o en inglés OOP) es un estilo de programación muy utilizado, donde creas y utilizas estructuras de datos de una forma muy similar a la vida real, lo que facilita considerablemente la forma de planificar y preparar el código de tus programas o aplicaciones.
@@ -810,9 +812,10 @@ Como ves, se trata de una forma que se asemeja bastante al mundo real, y puede s
 Todo esto puede complicarse bastante, pero una vez sentadas estas bases, ya podemos comenzar a ver un poco de código para entender como funciona la Programación orientada a objetos en Javascript.
 
 > Fuente: lenguajejs.com
+
 ### 7. ¿Qué es una promesa en JavaScript?
 
-Las promesas son una forma de manejar tareas asíncronas y, junto con async-await, nos permiten escribir un código más claro y legible.
+Las promesas son una forma de manejar tareas asíncronas y, junto con async-await(que veremos más adelante), nos permiten escribir un código más claro y legible.
 
 El término asíncrono se refiere a una situación en la que dos o más eventos no ocurren al mismo tiempo, es decir, pueden suceder varias cosas relacionadas sin esperar a que se complete la acción anterior.
 
@@ -821,11 +824,13 @@ En JavaScript, las funciones asíncronas son muy importantes debido a la natural
 Por ejemplo, utilizaremos un código asíncrono en las APIs que obtienen un archivo de la red, cuando accedemos a una base de datos y devolvemos datos de ella, cuando accedemos a una transmisión de video desde una cámara web, o si estamos transmitiendo la pantalla a un casco de realidad virtual.
 
 Una promesa puede estar en uno de estos estados:
-pending (pendiente): estado inicial, ni cumplida ni rechazada.
-fulfilled (cumplida): significa que la operación se completó con éxito.
-rejected (rechazada): significa que la operación falló.
+* pending (pendiente): estado inicial, ni cumplida ni rechazada.
+* fulfilled (cumplida): significa que la operación se completó con éxito.
+* rejected (rechazada): significa que la operación falló.
+
 Veamos en un gráfico lo que esto significa:
 
+![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/e375b860-7534-47fb-9bf7-94ea0b01f287)
 > Fuente:freecodecamp.org
 
 La función que se pasa a una nueva promesa se llama ejecutora. Sus argumentos (resolve y reject) se denominan callbacks y los proporciona JavaScript. Cuando el ejecutor obtiene el resultado, ya sea ahora o más tarde, debe llamar a una de estas callbacks.
@@ -863,6 +868,7 @@ promesa.then(
   error => alert(error) // Muestra "Error: Whoops!" despues de 1 segundo
 );
 ```
+
 ### 8. ¿Qué hacen async y await por nosotros?
 
 Usamos la palabra “async” antes de una función para decir que es asíncrona y la palabra “await”, que pausa la ejecución de la función a la espera de que se obtengan todos los datos y siempre debe estar dentro de la función async.
