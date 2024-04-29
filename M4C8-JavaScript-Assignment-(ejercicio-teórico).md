@@ -1,5 +1,3 @@
-Welcome to the Checkpoint_8 wiki!
-
 ### 1. ¿Qué tipo de bucles hay en JavaScript?
 ### 2. ¿Cuáles son las diferencias entre const, let y var?
 ### 3. ¿Qué es una función de flecha?
@@ -11,8 +9,4 @@ Welcome to the Checkpoint_8 wiki!
 
 ### Ejercicio práctico.
 
-    1. Cree un bucle for en JavaScript que imprima cada nombre en esta lista:
-           miLista = “velma”, “exploradora”, “jane”, “john”, “harry”
-    2. Cree un bucle while que recorra la misma lista y también imprima los nombres.
-           Nota: Recuerda crear un contador para que el ciclo no sea infinito.
-    3. Cree una función de flecha que devuelva "Hola mundo".
+https://github.com/VicenteHeredia/Checkpoint_8/blob/main/javascript.js
