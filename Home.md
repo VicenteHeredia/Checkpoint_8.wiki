@@ -332,10 +332,10 @@ Al igual que let, la declaración const se eleva a la parte superior, pero no se
 #### Diferencias.
 Así pues, resumiendo, las diferencias entre variables son, básicamente, cuatro:
 
-*Las declaraciones var tienen un ámbito global o un ámbito función/local, mientras que let y const tienen un ámbito de bloque.
-*Las variables var pueden ser modificadas y re-declaradas dentro de su ámbito; las variables let pueden ser modificadas, pero no re-declaradas; las variables const no pueden ser modificadas ni re-declaradas.
-*Todas ellas se elevan a la parte superior de su ámbito. Pero mientras que las variables var se inicializan con undefined, let y const no se inicializan.
-*Mientras que var y let pueden ser declaradas sin ser inicializadas, const debe ser inicializada durante la declaración.
+* Las declaraciones var tienen un ámbito global o un ámbito función/local, mientras que let y const tienen un ámbito de bloque.
+* Las variables var pueden ser modificadas y re-declaradas dentro de su ámbito; las variables let pueden ser modificadas, pero no re-declaradas; las variables const no pueden ser modificadas ni re-declaradas.
+* Todas ellas se elevan a la parte superior de su ámbito. Pero mientras que las variables var se inicializan con undefined, let y const no se inicializan.
+* Mientras que var y let pueden ser declaradas sin ser inicializadas, const debe ser inicializada durante la declaración.
 
 > Fuente: freecodecamp.org
 ### 3. ¿Qué es una función de flecha?
@@ -414,12 +414,12 @@ let sum = (a, b) => {  // la llave abre una función multilínea
 console.log( sum(1, 2) ); // 3
 ```
 
-En resumen:
+#### Resumen.
 La función de flecha es útil para acciones simples, especialmente las de una sola línea.
 La función de flecha puede ser utilizada de dos formas:
 
-Sin llaves: (...args) => expression – el lado derecho es una expresión: la función la evalúa y devuelve el resultado. Pueden omitirse los paréntesis si solo hay un argumento, por ejemplo n => n*2.
-Con llaves: (...args) => { body } – las llaves nos permiten escribir varias declaraciones dentro de la función, pero necesitamos un return explícito para devolver algo.
+* Sin llaves: (...args) => expression – el lado derecho es una expresión: la función la evalúa y devuelve el resultado. Pueden omitirse los paréntesis si solo hay un argumento, por ejemplo n => n*2.
+* Con llaves: (...args) => { body } – las llaves nos permiten escribir varias declaraciones dentro de la función, pero necesitamos un return explícito para devolver algo.
 
 ### 4. ¿Qué es la deconstrucción de variables?
 La denominada deconstrucción de variables es también denominada en español como desestructuración de variables. Es así como me voy a referir a ella a partir de ahora.
