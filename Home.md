@@ -1,1 +1,1 @@
-Welcome to the Checkpoint_8 wiki!
+M4C8 JavaScript Assignment
