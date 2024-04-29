@@ -166,7 +166,7 @@ ECMAScript es una especificación de lenguaje de scripting en la que se basa Jav
 #### Declaración de variable var.
 Antes de la llegada de ECMASCRIPT-6, las declaraciones var eran las que se utilizaban. Pero su uso daba algunos problemas a la hora de programar con ellas. 
 
-Problema número 1, relacionado con el ámbito de var.
+**Problema número 1**, relacionado con el ámbito de var.
 El ámbito, significa esencialmente dónde están disponibles estas variables para su uso. Las declaraciones var tienen un ámbito global o un ámbito de función/local.
 
 El ámbito es global cuando una variable var se declara fuera de una función. Esto significa que cualquier variable que se declare con var fuera de una función está disponible para su uso en toda la pantalla.
@@ -192,7 +192,7 @@ Aquí, saludar tiene un ámbito global porque existe fuera de la función mientr
 ```
 Obtendremos un error que se debe a que hola no está disponible fuera de la función.
 
-Problema número 2, relacionado con que las variables realizadas con var se pueden volver a declarar y modificar.
+**Problema número 2**, relacionado con que las variables realizadas con var se pueden volver a declarar y modificar.
 Esto significa que podemos hacer esto dentro del mismo ámbito y no obtendremos un error.
 ```
     var saludar = "hey, hola";
@@ -203,7 +203,7 @@ y esto también
     var saludar = "hey, hola";
     saludar = "dice Hola tambien";
 ```
-Problema número 3, relacionado con el denominado hoisting de var.
+**Problema número 3**, relacionado con el denominado hoisting de var.
 Hoisting es un mecanismo de JavaScript en el que las variables y declaraciones de funciones se mueven a la parte superior de su ámbito antes de la ejecución del código. Esto significa que si codificamos de la siguiente forma:
 ```
     console.log (saludar);
@@ -217,7 +217,7 @@ se interpretará así:
 ```
 Entonces las variables con var se elevan a la parte superior de su ámbito y se inicializan con un valor de undefined.
 
-Problema número 4, relacionado la forma en la que var se comporta.
+**Problema número 4**, relacionado la forma en la que var se comporta.
 Veamos un ejemplo de código:
 ```
     var saludar = "hey, hola";
@@ -240,7 +240,7 @@ Tras la llegada de ECMASCRIPT-6, se han podido utilizar dos nuevas declaraciones
 #### Declaración de variable let.
 let es una mejora de las declaraciones que antes se realizaban con var y  resuelve problemas que antes se daban.
 
-Primera característica: let tiene un ámbito de bloque.
+**Primera característica**: let tiene un ámbito de bloque.
 Un bloque es un trozo de código delimitado por {}. Un bloque está entre llaves. Dicho de otra forma: todo lo que está dentro de llaves es un bloque.
 
 Una variable declarada en un bloque con let  solo está disponible para su uso dentro de ese bloque. Veamos esto con un ejemplo:
@@ -256,7 +256,7 @@ Una variable declarada en un bloque con let  solo está disponible para su uso d
 ```
 Vemos que el uso de hola fuera de su bloque (las llaves donde se definió) devuelve un error. Esto se debe a que las variables let tienen un alcance de bloque.
 
-Segunda característica: let puede modificarse pero no volver a declararse.
+**Segunda característica**: let puede modificarse pero no volver a declararse.
 Al igual que var,  una variable declarada con let puede ser actualizada dentro de su ámbito. A diferencia de var, una variable let no puede ser re-declarada dentro de su ámbito. Así que mientras esto funciona:
 ```
     let saludar = "dice Hola";
@@ -282,7 +282,7 @@ Esto hace que let sea una mejor opción que var. Cuando se utiliza let, no hay q
 
 Además, como una variable no puede ser declarada más de una vez dentro de un ámbito, entonces el problema discutido anteriormente que ocurre con var no sucede.
 
-Característica tercera: hoisting de let
+**Característica tercera**: hoisting de let
 Al igual que  var, las declaraciones let se elevan a la parte superior. A diferencia de var que se inicializa como undefined, la palabra clave let no se inicializa. Sí que si intentas usar una variable let antes de declararla, obtendrás un Reference Error.
 
 #### Declaración de variable const.
@@ -290,10 +290,10 @@ Las variables declaradas con const mantienen valores constantes.
 
 Veamos qué similitudes tiene con la declaración let.
 
-Similitud primera: la declaracione const tienen un ámbito de bloque.
+**Similitud primera**: la declaracione const tienen un ámbito de bloque.
 Al igual que las declaraciones let, solamente se puede acceder a las declaraciones const dentro del bloque en el que fueron declaradas.
 
-Similitud segunda: const no puede modificarse ni volver a declararse
+**Similitud segunda**: const no puede modificarse ni volver a declararse
 Esto significa que el valor de una variable declarada con const s el mismo dentro de su ámbito. No se puede actualizar ni volver a declarar. Así que si declaramos una variable con const, no podemos hacer esto:
 ```
     const saludar = "dice Hola";
@@ -326,15 +326,16 @@ podemos hacer esto:
 ```
 Esto actualizará el valor de saludar.mensaje sin devolver errores.
 
-Similitud tercera: hoisting de const.
+**Similitud tercera**: hoisting de const.
 Al igual que let, la declaración const se eleva a la parte superior, pero no se inicializan.
 
+#### Diferencias.
 Así pues, resumiendo, las diferencias entre variables son, básicamente, cuatro:
 
-Las declaraciones var tienen un ámbito global o un ámbito función/local, mientras que let y const tienen un ámbito de bloque.
-Las variables var pueden ser modificadas y re-declaradas dentro de su ámbito; las variables let pueden ser modificadas, pero no re-declaradas; las variables const no pueden ser modificadas ni re-declaradas.
-Todas ellas se elevan a la parte superior de su ámbito. Pero mientras que las variables var se inicializan con undefined, let y const no se inicializan.
-Mientras que var y let pueden ser declaradas sin ser inicializadas, const debe ser inicializada durante la declaración.
+*Las declaraciones var tienen un ámbito global o un ámbito función/local, mientras que let y const tienen un ámbito de bloque.
+*Las variables var pueden ser modificadas y re-declaradas dentro de su ámbito; las variables let pueden ser modificadas, pero no re-declaradas; las variables const no pueden ser modificadas ni re-declaradas.
+*Todas ellas se elevan a la parte superior de su ámbito. Pero mientras que las variables var se inicializan con undefined, let y const no se inicializan.
+*Mientras que var y let pueden ser declaradas sin ser inicializadas, const debe ser inicializada durante la declaración.
 
 > Fuente: freecodecamp.org
 ### 3. ¿Qué es una función de flecha?
