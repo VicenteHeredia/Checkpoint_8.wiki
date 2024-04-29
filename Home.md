@@ -340,7 +340,7 @@ Así pues, resumiendo, las diferencias entre variables son, básicamente, cuatro
 > Fuente: freecodecamp.org
 
 ### 3. ¿Qué es una función de flecha?
-#### Definición.
+#### 3.1. Definición.
 La funcione flecha es una forma simple y concisa para crear funciones, que a menudo es mejor que la expresión de función.
 
 Se llama función de flecha, porque se ve así:
@@ -419,7 +419,7 @@ let sum = (a, b) => {  // la llave abre una función multilínea
 console.log( sum(1, 2) ); // 3
 ```
 
-#### Resumen.
+#### 3.2. Resumen.
 La función de flecha es útil para acciones simples, especialmente las de una sola línea.
 La función de flecha puede ser utilizada de dos formas:
 
@@ -430,7 +430,6 @@ La función de flecha puede ser utilizada de dos formas:
 La denominada deconstrucción de variables es también denominada en español como desestructuración de variables. Es así como me voy a referir a ella a partir de ahora.
 
 La asignación de desestructuración es una característica que tiene JavaScript desde ECMAScript-6.
-
 
 La desestructuración es una expresión que hace posible extraer valores de las matrices, o propiedades de objetos, en otras variables. Es decir, podemos obtener datos de matrices y objetos, y asignarlos a variables.
 ![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/5cf9bc88-4ed8-46bd-a0fa-d0a71e2a9e25)
@@ -476,7 +475,7 @@ let saludo, pronombre;
 console.log(saludo);//"Hola"
 console.log(pronombre);//"yo"
 ```
-Nota que las variables son establecidas de izquierda a derecha. De esta manera la primera variable obtiene el valor del primer elemento de la matriz, la segunda variable obtiene el valor del segundo elemento de la matriz, y así sucesivamente.
+Las variables son establecidas de izquierda a derecha. De esta manera la primera variable obtiene el valor del primer elemento de la matriz, la segunda variable obtiene el valor del segundo elemento de la matriz, y así sucesivamente.
 
 Cómo excluir elementos en una matriz.
 Si, por ejemplo, queremos obtener el primer y el último elemento de nuestra matriz, lo haremos de la siguiente manera:
@@ -532,7 +531,7 @@ console.log(nombre);//"Sara"
 ```
 De esta manera nombre es "Sara", porque no está definido en la matriz.
 
-Intercambio de valores usando la asignación de desestructuración
+Intercambio de valores usando la asignación de desestructuración.
 Podemos usar la asignación de desestructuración para intercambiar valores de las variables.
 ```
 let a = 3;
@@ -589,7 +588,7 @@ let nombre, pais, trabajo;
 console.log(nombre);// Error : "Unexpected token ="
 ```
 
-Por qué nos devuelve un "Error": nos hemos olvidado de agregar () antes de las llaves.
+¿Por qué nos devuelve "Error"?: porque nos hemos olvidado de agregar () antes de las llaves.
 
 Los paréntesis alrededor de la declaración de asignación es una sintaxis requerida cuando usamos la asignación de desestructuración sin una declaración. Esto es así porque los {} en el lado izquierdo se considera un bloque y no un objeto literal. Así que aquí está como hacer esto de la marea correcta:
 ```
