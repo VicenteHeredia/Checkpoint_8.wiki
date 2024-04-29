@@ -1,0 +1,1 @@
+1. ¿Qué tipo de bucles hay en JavaScript?
