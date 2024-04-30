@@ -1,7 +1,8 @@
 # M4C8 JavaScript Assignment
 
-### 1. ¿Qué tipo de bucles hay en JavaScript?
 ***
+
+### 1. ¿Qué tipo de bucles hay en JavaScript?
 
 Los bucles nos permiten repetir el código, de forma fácil y rápida, las veces que lo necesitemos.
 
@@ -153,6 +154,8 @@ console.log("Bucle finalizado.")
 En este código podemos observar que el incremento que tenemos en la última línea dentro del bucle i = i + 1;, a diferencia del bucle for, no ocurre en el bucle while dentro del if, por lo que en la iteración 5, se entrará en el bucle if, el continue hará que saltes al principio del bucle pero no se incrementará el contador porque en ningún caso estamos pasando por el incremento. Por esa razón, nos quedaremos en un eterno bucle infinito, salvo que incluyamos un incremento dentro del if y antes del continue.
 
 La diferencia del continue en el bucle while y en el bucle for, es que en el primero, el incremento se hace de forma manual y se tiene que llegar explícitamente a esa parte para incrementar el valor del contador. En el caso del for, el incremento va incluido en la parte entre paréntesis, por lo que al hacer el continue se incrementa automáticamente.
+
+***
 
 ### 2. ¿Cuáles son las diferencias entre const, let y var?
 
@@ -338,7 +341,8 @@ Así pues, resumiendo, las diferencias entre variables son, básicamente, cuatro
 * Todas ellas se elevan a la parte superior de su ámbito. Pero mientras que las variables var se inicializan con undefined, let y const no se inicializan.
 * Mientras que var y let pueden ser declaradas sin ser inicializadas, const debe ser inicializada durante la declaración.
 
-> Fuente: freecodecamp.org
+
+***
 
 ### 3. ¿Qué es una función de flecha?
 #### 3.1. Definición.
@@ -426,6 +430,8 @@ La función de flecha puede ser utilizada de dos formas:
 
 * Sin llaves: (...args) => expression – el lado derecho es una expresión: la función la evalúa y devuelve el resultado. Pueden omitirse los paréntesis si solo hay un argumento, por ejemplo n => n*2.
 * Con llaves: (...args) => { body } – las llaves nos permiten escribir varias declaraciones dentro de la función, pero necesitamos un return explícito para devolver algo.
+
+***
 
 ### 4. ¿Qué es la deconstrucción de variables?
 La denominada deconstrucción de variables es también denominada en español como desestructuración de variables. Es así como me voy a referir a ella a partir de ahora.
@@ -725,6 +731,8 @@ function persona({nombre: x = "Sara", trabajo: y = "Desarrolladora"} = {}) {
 persona({nombre});//"Sara"
 ```
 
+***
+
 ### 5. ¿Qué hace el operador de extensión en JavaScript?
 
 El operador de extensión también está disponible desde el año 2015 con ECMASCRIPT-6. En inglés se denomina spread operator. Así lo denominaremos a partir de ahora en esta explicación
@@ -776,6 +784,8 @@ El operador spread utiliza internamente iteradores para iterar los elementos.
 El operador spread es usado para pasar un array a funciones que normalmente requieren una lista de muchos argumentos.
 
 
+***
+
 ### 6. ¿Qué es la programación orientada a objetos?
 
 La Programación Orientada a Objetos (POO, o en inglés OOP) es un estilo de programación muy utilizado, donde creas y utilizas estructuras de datos de una forma muy similar a la vida real, lo que facilita considerablemente la forma de planificar y preparar el código de tus programas o aplicaciones.
@@ -805,6 +815,8 @@ Como ves, se trata de una forma que se asemeja bastante al mundo real, y puede s
 
 Todo esto puede complicarse bastante, pero una vez sentadas estas bases, ya podemos comenzar a ver un poco de código para entender como funciona la Programación orientada a objetos en Javascript.
 
+
+***
 
 ### 7. ¿Qué es una promesa en JavaScript?
 
@@ -864,6 +876,8 @@ promesa.then(
   error => alert(error) // Muestra "Error: Whoops!" despues de 1 segundo
 );
 ```
+
+***
 
 ### 8. ¿Qué hacen async y await por nosotros?
 
