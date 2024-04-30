@@ -4,20 +4,22 @@
 
 ### 1. ¿Qué tipo de bucles hay en JavaScript?
 
-Los bucles nos permiten repetir el código, de forma fácil y rápida, las veces que lo necesitemos.
+Los bucles nos permiten repetir el código de forma fácil y rápida, las veces que lo necesitemos.
 
 La forma de funcionamiento es la siguiente.
 ![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/86707276-8403-4a10-a0c1-03d7599d6864)
-
 > Fuente: lenguajejs.com
 
 Hay muchos diferentes tipos de bucles, pero esencialmente, todos hacen lo mismo: repiten una acción varias veces.
 Los diversos mecanismos de bucle ofrecen diferentes formas de definir los puntos de inicio y terminación del bucle.
+
 **En JavaScript podemos realizar los siguientes tipos de bucles principalmente: while, do...while y for.**
 
 #### 1.1. Bucle while.
 
-El bucle while es uno de los bucles más simples que podemos crear. Tiene tres partes: la inicialización de la variable contador, la condición planteada y el incremento deseado.
+El bucle while es uno de los bucles más simples que podemos crear.
+
+Tiene tres partes: **la inicialización de la variable contador, la condición planteada y el incremento deseado**.
 
 Con el siguiente ejemplo de sintaxis del código podemos entender su forma de funcionar:
 ```
@@ -35,11 +37,12 @@ Los pasos que se realizan para comprender de lo que ocurre dentro del código an
 ![Captura desde 2024-04-29 17-01-22](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/ce972519-f707-4bc5-b774-3304c657639b)
 > Fuente: lenguajejs.com
 
-La operación i = i + 1 es lo que se suele llamar un incremento de una variable. Es muy común simplificarla como i++, que hace exactamente lo mismo: aumenta en 1 su valor.
+La operación i = i + 1 es lo que se suele llamar un incremento de una variable.
+Es muy común simplificarla como i++, que hace exactamente lo mismo: aumenta en 1 su valor.
 
 #### 1.2. Bucle do...while.
 
-Es una variación del bucle while. La diferencia fundamental, a parte de variar un poco la sintaxis, es que **este tipo de bucle siempre se ejecuta una vez, al contrario que el bucle while que en algún caso podría no ejecutarse nunca.**
+Es una variación del bucle while. La diferencia fundamental es que **este tipo de bucle siempre se ejecuta una vez, al contrario que el bucle while que en algún caso podría no ejecutarse nunca**.
 
 Veamos un ejemplo práctico de sintaxis:
 ```
@@ -60,7 +63,7 @@ En el código podemos observar lo siguiente:
 
 #### 1.3. Bucle for.
 
-El bucle for es quizás uno de los más utilizados en el mundo de la programación.
+El bucle for **es uno de los más utilizados** en el mundo de la programación.
 Para entender su funcionamiento, vamos a tomar como referencia el ejemplo anterior utilizado para el bucle while:
 ```
 // for (inicialización; condición; incremento)
@@ -76,9 +79,12 @@ La descripción del código es el siguiente:
 
 Podemos observar que la sintaxis de un bucle for es mucho más compacta y rápida de escribir que la de un bucle while, sin embargo puede parecernos más críptica cuando la vemos por primera vez.
 
-La sintaxis del bucle for es mucho más práctica porque te obliga a escribir la inicialización, la condición y el incremento antes del propio bucle, y eso hace que no te olvides de estos tres puntos fundamentales, cosa que suele ocurrir en los bucles while, lo que suele desembocar en un bucle infinito. Aunque también puede ocurrir en el bucle for, suele ser menos habitual.
+**La sintaxis del bucle for es mucho más práctica porque te obliga a escribir la inicialización, la condición y el incremento antes del propio bucle**, y eso hace que no te olvides de estos tres puntos fundamentales, cosa que suele ocurrir en los bucles while, lo que suele desembocar en un bucle infinito. Aunque eso también puede ocurrir en el bucle for, suele ser menos habitual.
+
+Otras observaciones en relación al comportamiento de los bucles son las siguientes.
 
 **Interrupción de bucles.**
+
 Por norma general, un buen hábito de programación cuando creamos bucles es pensar la forma de hacer que esos bucles siempre vayan desde un número inicial a un número final y terminen las repeticiones. De esta forma son predecibles y fáciles de leer. Sin embargo, en algunas ocasiones nos puede interesar hacer interrupciones o saltos de iteraciones para conseguir algo más específico que con un bucle íntegro es más complejo de conseguir.
 
 Para interrumpir un bucle utilizaremos break, tanto en bucles while como en bucles for.
@@ -115,6 +121,7 @@ En este caso, no hay conflicto con los bucle while, ya que el break no vuelve a 
 No obstante, recuerda que estas interrupciones sólo deben usarse en casos muy específicos. Siempre es preferible que el bucle sea predecible y no tenga demasiadas situaciones excepcionales que interrumpan el flujo, ya que a la larga son difíciles de modificar y mantener.
 
 **Salta un bucle.**
+
 Puede ocurrir que queramos saltarnos una iteración concreta. Por ejemplo, queremos hacer un bucle que muestre los números del 0 al 10, pero queremos que el número 5 se lo salte y no lo muestre, continuando con el resto.
 
 Para eso podemos hacer uso de continue, que es una sentencia que al llegar a ella dentro de un bucle, el programa salta y abandona esa iteración, volviendo al principio del bucle.
@@ -142,7 +149,7 @@ let i = 0;
 while (i < 11) {
 
   if (i == 5) {
-    continue;       //¡¡¡CUIDADO!!!, bucle infinito
+    continue;    //**¡¡¡CUIDADO!!!**, bucle infinito
   }
 
   console.log("Iteración número ", i);
@@ -153,7 +160,7 @@ console.log("Bucle finalizado.")
 ```
 En este código podemos observar que el incremento que tenemos en la última línea dentro del bucle i = i + 1;, a diferencia del bucle for, no ocurre en el bucle while dentro del if, por lo que en la iteración 5, se entrará en el bucle if, el continue hará que saltes al principio del bucle pero no se incrementará el contador porque en ningún caso estamos pasando por el incremento. Por esa razón, nos quedaremos en un eterno bucle infinito, salvo que incluyamos un incremento dentro del if y antes del continue.
 
-La diferencia del continue en el bucle while y en el bucle for, es que en el primero, el incremento se hace de forma manual y se tiene que llegar explícitamente a esa parte para incrementar el valor del contador. En el caso del for, el incremento va incluido en la parte entre paréntesis, por lo que al hacer el continue se incrementa automáticamente.
+**La diferencia del continue en el bucle while y en el bucle for, es que en el primero, el incremento se hace de forma manual y se tiene que llegar explícitamente a esa parte para incrementar el valor del contador. En el caso del for, el incremento va incluido en la parte entre paréntesis, por lo que al hacer el continue se incrementa automáticamente.**
 
 ***
 
@@ -168,9 +175,11 @@ ECMAScript es una especificación de lenguaje de scripting en la que se basa Jav
 > Fuente: raulpacheco.dev
 
 #### 2.2. Declaración de variable var.
+
 Antes de la llegada de ECMASCRIPT-6, las declaraciones var eran las que se utilizaban. Pero su uso daba algunos problemas a la hora de programar con ellas. 
 
 **Problema número 1**, relacionado con el ámbito de var.
+
 El ámbito, significa esencialmente dónde están disponibles estas variables para su uso. Las declaraciones var tienen un ámbito global o un ámbito de función/local.
 
 El ámbito es global cuando una variable var se declara fuera de una función. Esto significa que cualquier variable que se declare con var fuera de una función está disponible para su uso en toda la pantalla.
@@ -197,6 +206,7 @@ Aquí, saludar tiene un ámbito global porque existe fuera de la función mientr
 Obtendremos un error que se debe a que hola no está disponible fuera de la función.
 
 **Problema número 2**, relacionado con que las variables realizadas con var se pueden volver a declarar y modificar.
+
 Esto significa que podemos hacer esto dentro del mismo ámbito y no obtendremos un error.
 ```
     var saludar = "hey, hola";
@@ -208,6 +218,7 @@ y esto también
     saludar = "dice Hola tambien";
 ```
 **Problema número 3**, relacionado con el denominado hoisting de var.
+
 Hoisting es un mecanismo de JavaScript en el que las variables y declaraciones de funciones se mueven a la parte superior de su ámbito antes de la ejecución del código. Esto significa que si codificamos de la siguiente forma:
 ```
     console.log (saludar);
@@ -222,6 +233,7 @@ se interpretará así:
 Entonces las variables con var se elevan a la parte superior de su ámbito y se inicializan con un valor de undefined.
 
 **Problema número 4**, relacionado la forma en la que var se comporta.
+
 Veamos un ejemplo de código:
 ```
     var saludar = "hey, hola";
@@ -237,14 +249,17 @@ Vemos que si tiempos > 3 devuelve true, saludar se redefine para "dice Hola tamb
 
 Si hemos utilizado saludar en otras partes de tu código, obtendremos un resultado inesperado. Esto probablemente causará muchos errores en nuestro código.
 
-Para poder mejorar la forma de utilizar la declaración de variables de una manera más apropiada y sin problemas, como ya se ha indicado, en el año 2015, con 
 
-Tras la llegada de ECMASCRIPT-6, se han podido utilizar dos nuevas declaraciones de variables para programar: let y const. Veamos que ofrecen cada una de ellas.
+Tras la llegada de ECMASCRIPT-6, se han podido utilizar dos nuevas declaraciones de variables para programar: let y const.
+
+Veamos que ofrecen cada una de ellas.
 
 #### 2.2. Declaración de variable let.
+
 let es una mejora de las declaraciones que antes se realizaban con var y  resuelve problemas que antes se daban.
 
 **Primera característica**: let tiene un ámbito de bloque.
+
 Un bloque es un trozo de código delimitado por {}. Un bloque está entre llaves. Dicho de otra forma: todo lo que está dentro de llaves es un bloque.
 
 Una variable declarada en un bloque con let  solo está disponible para su uso dentro de ese bloque. Veamos esto con un ejemplo:
@@ -261,6 +276,7 @@ Una variable declarada en un bloque con let  solo está disponible para su uso d
 Vemos que el uso de hola fuera de su bloque (las llaves donde se definió) devuelve un error. Esto se debe a que las variables let tienen un alcance de bloque.
 
 **Segunda característica**: let puede modificarse pero no volver a declararse.
+
 Al igual que var,  una variable declarada con let puede ser actualizada dentro de su ámbito. A diferencia de var, una variable let no puede ser re-declarada dentro de su ámbito. Así que mientras esto funciona:
 ```
     let saludar = "dice Hola";
@@ -286,18 +302,22 @@ Esto hace que let sea una mejor opción que var. Cuando se utiliza let, no hay q
 
 Además, como una variable no puede ser declarada más de una vez dentro de un ámbito, entonces el problema discutido anteriormente que ocurre con var no sucede.
 
-**Característica tercera**: hoisting de let
+**Característica tercera**: hoisting de let.
+
 Al igual que  var, las declaraciones let se elevan a la parte superior. A diferencia de var que se inicializa como undefined, la palabra clave let no se inicializa. Sí que si intentas usar una variable let antes de declararla, obtendrás un Reference Error.
 
 #### 2.3. Declaración de variable const.
+
 Las variables declaradas con const mantienen valores constantes.
 
 Veamos qué similitudes tiene con la declaración let.
 
 **Similitud primera**: la declaración const tienen un ámbito de bloque.
+
 Al igual que las declaraciones let, solamente se puede acceder a las declaraciones const dentro del bloque en el que fueron declaradas.
 
-**Similitud segunda**: const no puede modificarse ni volver a declararse
+**Similitud segunda**: const no puede modificarse ni volver a declararse.
+
 Esto significa que el valor de una variable declarada con const s el mismo dentro de su ámbito. No se puede actualizar ni volver a declarar. Así que si declaramos una variable con const, no podemos hacer esto:
 ```
     const saludar = "dice Hola";
@@ -331,9 +351,11 @@ podemos hacer esto:
 Esto actualizará el valor de saludar.mensaje sin devolver errores.
 
 **Similitud tercera**: hoisting de const.
+
 Al igual que let, la declaración const se eleva a la parte superior, pero no se inicializan.
 
 #### 2.4. Diferencias.
+
 Así pues, resumiendo, las diferencias entre variables son, básicamente, cuatro:
 
 * Las declaraciones var tienen un ámbito global o un ámbito función/local, mientras que let y const tienen un ámbito de bloque.
@@ -345,7 +367,9 @@ Así pues, resumiendo, las diferencias entre variables son, básicamente, cuatro
 ***
 
 ### 3. ¿Qué es una función de flecha?
+
 #### 3.1. Definición.
+
 La funcione flecha es una forma simple y concisa para crear funciones, que a menudo es mejor que la expresión de función.
 
 Se llama función de flecha, porque se ve así:
@@ -364,6 +388,7 @@ Lo podemos ver con el ejemplo concreto siguiente.
 
 ![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/fbf12048-09a8-4d92-aa85-0a3d4d3b4d57)
 > Fuente: ed.team
+
 ```
 let sum = (a, b) => a + b;
 ```
@@ -410,6 +435,7 @@ Las funciones de flecha pueden parecer desconocidas y poco legibles al principio
 Son muy convenientes para acciones simples de una línea.
 
 También existe la función de flecha multilínea.
+
 La función de flecha que hemos visto anteriormente es muy simple. Toma los parámetros a la izquierda de =>, los evalúa y devuelve la expresión del lado derecho.
 
 A veces necesitamos una función más compleja, con múltiples expresiones o sentencias. En ese caso debemos encerrarlos entre llaves. La diferencia principal es que las llaves necesitan usar un return para devolver un valor (tal como lo hacen las funciones comunes).
@@ -425,7 +451,9 @@ console.log( sum(1, 2) ); // 3
 ```
 
 #### 3.2. Resumen.
+
 La función de flecha es útil para acciones simples, especialmente las de una sola línea.
+
 La función de flecha puede ser utilizada de dos formas:
 
 * Sin llaves: (...args) => expression – el lado derecho es una expresión: la función la evalúa y devuelve el resultado. Pueden omitirse los paréntesis si solo hay un argumento, por ejemplo n => n*2.
@@ -434,11 +462,13 @@ La función de flecha puede ser utilizada de dos formas:
 ***
 
 ### 4. ¿Qué es la deconstrucción de variables?
+
 La denominada deconstrucción de variables es también denominada en español como desestructuración de variables. Es así como me voy a referir a ella a partir de ahora.
 
 La asignación de desestructuración es una característica que tiene JavaScript desde ECMAScript-6.
 
 La desestructuración es una expresión que hace posible extraer valores de las matrices, o propiedades de objetos, en otras variables. Es decir, podemos obtener datos de matrices y objetos, y asignarlos a variables.
+
 ![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/5cf9bc88-4ed8-46bd-a0fa-d0a71e2a9e25)
 > Fuente: velog.io
 
@@ -455,9 +485,12 @@ console.log(nombre);//"Sara"
 ```
 Podemos ver que cuando queremos obtener los datos de una matriz, tenemos que hacer lo mismo una y otra vez.
 
-La asignación de desestructuración hace que esto sea más fácil. Veamos primero la asignación de desestructuración con matrices y, después, la desestructuración de objetos.
+La asignación de desestructuración hace que esto sea más fácil. 
 
-Desestructuración básica de una matriz.
+Veamos primero la asignación de desestructuración con matrices y, después, la desestructuración de objetos.
+
+#### 4.1. Desestructuración básica de una matriz.
+
 Si queremos extraer datos de matrices, podemos hacer esto:
 ```
 let introduccion = ["Hola", "yo" , "soy", "Sara"];
@@ -505,7 +538,8 @@ Es la coma es la que hace la “magia”. Sí que si queremos excluir todos los 
 ```
 let [,,,,] = ["Hola", "yo" , "soy", "Sara"];
 ```
-Asignación del resto de una matriz.
+**Asignación del resto de una matriz**.
+
 También podemos asignar algunos valores de una matriz a una variable y el resto a otra. Veamos cómo podríamos hacer esto:
 ```
 let [saludo,...introduccion] = ["Hola", "yo" , "soy", "Sara"];
@@ -515,7 +549,8 @@ console.log(introduccion);//["yo", "soy", "Sara"]
 ```
 Usando este patrón, puedes obtener y asignar la parte de la matriz faltante a una variable.
 
-Asignación de desestructuración con funciones
+**Asignación de desestructuración con funciones**.
+
 Podemos extraer los datos de una matriz devuelto por una función. Digamos que tenemos una función que retorna una matriz, como en el ejemplo:
 ```
 function obtenerArray() {
@@ -528,7 +563,8 @@ console.log(pronombre);//"yo"
 ```
 Obtenemos los mismos resultados.
 
-Usando valores por defecto
+**Usando valores por defecto**.
+
 Se pueden asignar valores por defecto a las variables en caso de que el valor que extraemos de una matriz sea  undefined:
 ```
 let [saludo = "Hola",nombre = "Sara"] = ["Hola"];
@@ -538,7 +574,8 @@ console.log(nombre);//"Sara"
 ```
 De esta manera nombre es "Sara", porque no está definido en la matriz.
 
-Intercambio de valores usando la asignación de desestructuración.
+**Intercambio de valores usando la asignación de desestructuración**.
+
 Podemos usar la asignación de desestructuración para intercambiar valores de las variables.
 ```
 let a = 3;
@@ -549,9 +586,7 @@ let b = 6;
 console.log(a);//6
 console.log(b);//3
 ```
-Ahora veamos cómo trabajar con la desestructuración de objetos.
-
-Desestructuración de objetos
+#### 4.2. Ahora veamos cómo trabajar con la desestructuración de objetos.
 
 Antes de ECMASCRIPT-6, para extraer datos de un objeto, y asignarlos a nuevas variables se hacía de la siguiente manera:
 ```
@@ -584,7 +619,8 @@ console.log(nombre);//"Sara"
 console.log(pais);//"Nigeria"
 console.log(trabajo);//Desarrolladora"
 ```
-Variables declaradas antes de ser asignadas.
+**Variables declaradas antes de ser asignadas**.
+
 La variables en objetos pueden ser declarados antes de ser asignadas con desestructuración:
 ```
 let persona = {nombre: "Sara", pais: "Nigeria", trabajo: "Desarrolladora"}; 
@@ -595,7 +631,8 @@ let nombre, pais, trabajo;
 console.log(nombre);// Error : "Unexpected token ="
 ```
 
-¿Por qué nos devuelve "Error"?: porque nos hemos olvidado de agregar () antes de las llaves.
+_¿Por qué nos devuelve "Error"?_:
+porque nos hemos olvidado de agregar () antes de las llaves.
 
 Los paréntesis alrededor de la declaración de asignación es una sintaxis requerida cuando usamos la asignación de desestructuración sin una declaración. Esto es así porque los {} en el lado izquierdo se considera un bloque y no un objeto literal. Así que aquí está como hacer esto de la marea correcta:
 ```
@@ -620,7 +657,8 @@ console.log(amigos);//undefined
 ```
 Pero si queremos usar un nuevo nombre de variable, bueno, podemos hacerlo.
 
-Usando un nuevo nombre de variable
+**Usando un nuevo nombre de variable**.
+
 Si queremos asignar valores de un objeto a una nueva variable en lugar de usar el nombre de su propiedad, podemos hacer esto:
 ```
 let persona = {nombre: "Sara", pais: "Nigeria", trabajo: "Desarrolladora"};
@@ -632,7 +670,8 @@ console.log(trabajar);//"Desarrolladora"
 ```
 Los valores extraídos son pasados a las nuevas variables otroNombre y trabajar.
 
-Usando valores por defecto
+**Usando valores por defecto**.
+
 Los valores por defecto también pueden ser usados en la desestructuración de objetos, en caso de que una variable sea undefined en un objeto del que desea extraer datos.
 ```
 let persona = {nombre: "Sara", pais: "Nigeria", trabajo: "Desarrolladora"};
@@ -655,7 +694,8 @@ console.log(compañera);//"Annie"
 ```
 Entonces nombre fue extraído de persona y asignado a una variable diferente. La variable amiga, por otra parte, fue undefined en persona, por lo que la variable compañera tiene asignado el valor por defecto.
 
-Nombre de propiedad calculado.
+**Nombre de propiedad calculado**.
+
 El nombre de propiedad calculado es otra característica de los objetos que también funciona para la desestructuración. Puedes especificar el nombre de una propiedad a través de una expresión, si lo pone entre corchetes.
 ```
 let propiedad = "nombre";
@@ -664,7 +704,7 @@ let {[propiedad] : otroNombre} = {nombre: "Sara", pais: "Nigeria", trabajo: "Des
 
 console.log(otroNombre);//"Sara"
 ```
-Combinando matrices con objetos.
+**Combinando matrices con objetos**.
 Las matrices también pueden ser usadas con objetos en la desestructuración de objetos.
 ```
 let persona = {nombre: "Sara", pais: "Nigeria", amigas: ["Annie", "Becky"]};
@@ -674,7 +714,8 @@ let {nombre:otroNombre, amigas: compañeras} = persona;
 console.log(otroNombre);//"Sara"
 console.log(compañeras);//["Annie", "Becky"]
 ```
-Anidamiento en desestructuración de Objetos.
+**Anidamiento en desestructuración de Objetos**.
+
 Objetos también pueden ser anidados al desestructurar:
 ```
 let persona = {
@@ -694,7 +735,7 @@ let {nombre:otroNombre,
 console.log(otroNombre);//"Sarah"
 console.log(region);//"Nigeria"
 ```
-Resto en la desestructuración de objetos.
+**Resto en la desestructuración de objetos**.
 La sintaxis del resto también se puede usar para obtener los valores restantes. Esas claves y sus valores se copian en un nuevo objeto:
 ```
 let persona = {nombre: "Sara", pais: "Nigeria", trabajo: "Desarrolladora" amigas: ["Annie", "Becky"]};
@@ -705,11 +746,13 @@ console.log(nombre);//"Sara"
 console.log(amigas);//["Annie", "Becky"]
 console.log(otros);// {pais: "Nigeria", trabajo: "Desarrolladora"}
 ```
-Aquí, las propiedades restantes, que no han sido extraídas, se asignan a la variable otros. La sintaxis del resto es ...otros. La variable ...otros se puede renombrar a cualquier variable que desee.
+Aquí, las propiedades restantes, que no han sido extraídas, se asignan a la variable otros. La sintaxis del resto es ...otros.
+La variable ...otros se puede renombrar a cualquier variable que desee.
 
 Por último, veamos como se puede usar la desestructuración de objetos en funciones.
 
-Desestructuración de objetos en funciones.
+#### 4.3. Desestructuración de objetos en funciones.
+
 La desestructuración de objetos se puede utilizar para asignar parámetros a las funciones:
 ```
 function persona({nombre: x, trabajo: y} = {}) {
@@ -735,7 +778,8 @@ persona({nombre});//"Sara"
 
 ### 5. ¿Qué hace el operador de extensión en JavaScript?
 
-El operador de extensión también está disponible desde el año 2015 con ECMASCRIPT-6. En inglés se denomina spread operator. Así lo denominaremos a partir de ahora en esta explicación
+El operador de extensión también está disponible desde el año 2015 con ECMASCRIPT-6. En inglés se denomina spread operator. Así lo denominaremos preferentemente aquí a partir de ahora.
+
 ![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/053c13ef-b871-43ca-8be0-b73bc3c91ecc)
 > Fuente: res.cloudinary.com
 
@@ -792,21 +836,23 @@ La Programación Orientada a Objetos (POO, o en inglés OOP) es un estilo de pro
 
 Una de las partes más complejas cuando estás empezando en el mundo de la programación (o incluso cuando ya llevas tiempo) es a la hora de crear las estructuras de datos. Con ejemplos sencillos, esto no es un problema, sin embargo, cuando los ejercicios se complican, una buena elección de una estructura de datos adecuada puede simplificar mucho el ejercicio, o complicarlo demasiado.
 
-Problemas comunes
-Cuando comenzamos a programar, nuestros ejemplos son bastante sencillos y faciles de controlar y modificar. Sin embargo, a medida que tenemos que programar cosas más complejas, todo se vuelve más complicado de organizar. Uno de los problemas más faciles de observar, es que comenzamos a tener una gran cantidad de variables y funciones, que al estar inconexas en nuestro código, es fácil que al seguir añadiendo más variables y funciones, nuestro código se descontrole y se vuelva muy difícil de entender.
+Cuando comenzamos a programar, nuestros ejemplos son bastante sencillos y fáciles de controlar y modificar. Sin embargo, a medida que tenemos que programar cosas más complejas, todo se vuelve más complicado de organizar. Uno de los problemas más faciles de observar, es que comenzamos a tener una gran cantidad de variables y funciones, que al estar inconexas en nuestro código, es fácil que al seguir añadiendo más variables y funciones, nuestro código se descontrole y se vuelva muy difícil de entender.
 
 Por esa razón, necesitamos una forma de organizar las variables y constantes, las funciones y tenerlo todo bien agrupado, de modo que con el tiempo, sea sencillo de entender, modificar y ampliar. Esa agrupación, en programación, se denomina Clase.
 
-Orientación a objetos
+**Orientación a objetos**.
+
 El concepto de orientación a objetos se ve muy claro cuando tenemos en nuestra mente el concepto de Clase. Todos los elementos relacionados con esa Clase los vamos a incluir en su interior. Por un lado, las variables y constantes que teníamos «sueltas» en nuestro programa, las agruparemos dentro de una clase, donde también incluiremos todas las funciones.
 
 Las variables y constantes incluidas en una clase se denominan propiedades, y se utilizan para guardar información relacionada (se suele denominar estado). Por otro lado, las funciones incluidas en una clase se denominan métodos y se utilizan para realizar una acción relacionada con la clase.
 
 El siguiente gráfico aclara muy bien los conceptos de los que hablamos.
+
 ![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/9784e2d8-2ffb-4ce1-89ac-ac53c28a6f42)
 > Fuente: lenguajejs.com
 
-Similitud con la vida real.
+**Similitud con la vida real**.
+
 Además de proveernos una forma de agrupar y organizar nuestro código y crear nuevos elementos basados en ellas sin repetirnos, las clases nos ofrecen una forma similar a la vida real de crear estructuras de datos, que de otra forma podría ser mucho más complejo.
 
 Si por ejemplo, necesitásemos añadir una variable que indique la velocidad que tiene el personaje, podríamos añadir una propiedad denominada velocidad que contenga un 5. Luego, podríamos incluir un método denominado correr que cambie esa propiedad velocidad a 10, y un método denominado caminar que la vuelva a cambiar a 5.
@@ -820,9 +866,9 @@ Todo esto puede complicarse bastante, pero una vez sentadas estas bases, ya pode
 
 ### 7. ¿Qué es una promesa en JavaScript?
 
-Las promesas son una forma de manejar tareas asíncronas y, junto con async-await(que veremos más adelante), nos permiten escribir un código más claro y legible.
+**Las promesas son una forma de manejar tareas asíncronas** y, junto con async-await(que veremos más adelante), nos permiten escribir un código más claro y legible.
 
-El término asíncrono se refiere a una situación en la que dos o más eventos no ocurren al mismo tiempo, es decir, pueden suceder varias cosas relacionadas sin esperar a que se complete la acción anterior.
+El término **asíncrono se refiere a una situación en la que dos o más eventos no ocurren al mismo tiempo**, es decir, pueden suceder varias cosas relacionadas sin esperar a que se complete la acción anterior.
 
 En JavaScript, las funciones asíncronas son muy importantes debido a la naturaleza de un solo subproceso de JavaScript. Con la ayuda de funciones asíncronas, el bucle de eventos de JavaScript puede encargarse de otras cosas cuando la función solicita algún otro recurso.
 
@@ -884,7 +930,7 @@ promesa.then(
 ![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/74f9f13e-22ec-4c95-90ef-b8f79038ef97)
 > Fuente: levelup.gitconnected.com
 
-Usamos la palabra “async” antes de una función para decir que es asíncrona y la palabra “await”, que pausa la ejecución de la función a la espera de que se obtengan todos los datos y siempre debe estar dentro de la función async.
+**Usamos la palabra “async” antes de una función para decir que es asíncrona y la palabra “await”, que pausa la ejecución de la función a la espera de que se obtengan todos los datos y siempre debe estar dentro de la función async**.
 ```
 async function fetchData() {
     try {
