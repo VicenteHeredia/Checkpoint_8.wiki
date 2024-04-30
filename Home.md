@@ -815,6 +815,9 @@ En JavaScript, las funciones asíncronas son muy importantes debido a la natural
 
 Por ejemplo, utilizaremos un código asíncrono en las APIs que obtienen un archivo de la red, cuando accedemos a una base de datos y devolvemos datos de ella, cuando accedemos a una transmisión de video desde una cámara web, o si estamos transmitiendo la pantalla a un casco de realidad virtual.
 
+![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/84e05260-d8a5-4217-b650-ea891b0e6051)
+> Fuente: medium.com
+
 Una promesa puede estar en uno de estos estados:
 * pending (pendiente): estado inicial, ni cumplida ni rechazada.
 * fulfilled (cumplida): significa que la operación se completó con éxito.
