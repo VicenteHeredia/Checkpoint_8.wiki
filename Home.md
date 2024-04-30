@@ -290,7 +290,7 @@ Las variables declaradas con const mantienen valores constantes.
 
 Veamos qué similitudes tiene con la declaración let.
 
-**Similitud primera**: la declaracione const tienen un ámbito de bloque.
+**Similitud primera**: la declaración const tienen un ámbito de bloque.
 Al igual que las declaraciones let, solamente se puede acceder a las declaraciones const dentro del bloque en el que fueron declaradas.
 
 **Similitud segunda**: const no puede modificarse ni volver a declararse
