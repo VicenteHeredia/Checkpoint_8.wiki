@@ -727,8 +727,8 @@ persona({nombre});//"Sara"
 ### 5. ¿Qué hace el operador de extensión en JavaScript?
 
 El operador de extensión también está disponible desde el año 2015 con ECMASCRIPT-6. En inglés se denomina spread operator. Así lo denominaremos a partir de ahora en esta explicación
-![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/befb66c7-2e15-4456-b53e-c7bc480a0322)
-> Fuente: medium.com
+![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/053c13ef-b871-43ca-8be0-b73bc3c91ecc)
+> Fuente: res.cloudinary.com
 
 Utilizando una función nativa de JavaScript como Math.max (que devuelve el argumento más grande de un array), planteamos código como ejemplo:
 ```
@@ -774,7 +774,6 @@ El operador spread utiliza internamente iteradores para iterar los elementos.
 
 El operador spread es usado para pasar un array a funciones que normalmente requieren una lista de muchos argumentos.
 
-> Fuente: es.javascript.info
 
 ### 6. ¿Qué es la programación orientada a objetos?
 
@@ -863,6 +862,9 @@ promesa.then(
 ```
 
 ### 8. ¿Qué hacen async y await por nosotros?
+
+![image](https://github.com/VicenteHeredia/Checkpoint_8/assets/152275830/74f9f13e-22ec-4c95-90ef-b8f79038ef97)
+> Fuente: levelup.gitconnected.com
 
 Usamos la palabra “async” antes de una función para decir que es asíncrona y la palabra “await”, que pausa la ejecución de la función a la espera de que se obtengan todos los datos y siempre debe estar dentro de la función async.
 ```
